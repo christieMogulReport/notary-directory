@@ -2,7 +2,7 @@
 title: Notaries open evenings, weekends & Sundays in Austin, TX
 slug: austin-tx-after-hours-notary
 description: 'Austin, TX notaries open after 5 PM, on Saturdays and on Sundays: UPS Stores with posted Sunday notary hours, an appointment-only evening notary office open until 11 PM, the Central Library, mobile notaries, and online notarization.'
-last_updated: '2026-11-26'
+last_updated: '2026-12-02'
 draft: false
 listings:
 - name: The UPS Store Wells Branch Plaza (1779 Wells Branch Pkwy)
@@ -69,7 +69,7 @@ Texas commissions online notaries: the Texas Secretary of State describes an Onl
 - Proof (formerly Notarize): <https://www.proof.com/>
 - BlueNotary: <https://bluenotary.us/>
 - OneNotary: <https://onenotary.com/>
-- NotaryLive: <https://notarylive.com/>
+- NotaryLive: <https://notarylive.com#christiejustice>
 
 ## Find or check a Texas notary
 

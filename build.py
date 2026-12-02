@@ -11,6 +11,7 @@ import sys
 from html import escape
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 from xml.sax.saxutils import escape as xml_escape
 
 ROOT = Path(__file__).resolve().parent
@@ -99,7 +100,82 @@ def load_config() -> dict[str, Any]:
         data["affiliate_disclosure"] = " ".join(disclosure.split())
     else:
         die("config affiliate_disclosure must be a string")
+    data["affiliate_urls"] = parse_affiliate_urls(data.get("affiliate_urls"))
     return data
+
+
+def parse_affiliate_urls(raw: Any) -> dict[str, str]:
+    """Map hostname -> approved affiliate URL (homepage links only)."""
+    if raw in (None, ""):
+        return {}
+    if not isinstance(raw, dict):
+        die("config affiliate_urls must be a mapping of host to URL")
+    partners: dict[str, str] = {}
+    for host, url in raw.items():
+        host_s = str(host or "").strip().lower()
+        if host_s.startswith("www."):
+            host_s = host_s[4:]
+        url_s = str(url or "").strip()
+        if not host_s or not url_s:
+            die("config affiliate_urls entries need a host and a URL")
+        partners[host_s] = url_s
+    return partners
+
+
+def homepage_affiliate(url: str, partners: dict[str, str]) -> str | None:
+    """Return the affiliate URL if *url* is a partner homepage, else None."""
+    raw = (url or "").strip()
+    if not raw or not partners:
+        return None
+    parsed = urlparse(raw)
+    if parsed.scheme not in ("http", "https"):
+        return None
+    host = (parsed.netloc or "").lower()
+    if host.startswith("www."):
+        host = host[4:]
+    dest = partners.get(host)
+    if not dest:
+        return None
+    path = parsed.path or "/"
+    if path not in ("", "/"):
+        return None
+    return dest
+
+
+def _strip_attr(attrs: str, name: str) -> str:
+    return re.sub(rf"""\s*\b{name}=(["']).*?\1""", "", attrs, flags=re.IGNORECASE)
+
+
+ANCHOR_RE = re.compile(
+    r"""<a\s+([^>]*?)href=(["'])([^"']+)\2([^>]*)>""",
+    re.IGNORECASE,
+)
+
+
+def rewrite_affiliate_anchors(html: str, partners: dict[str, str]) -> str:
+    """Point partner homepage anchors at the approved affiliate URL."""
+    if not html or not partners:
+        return html
+    approved = set(partners.values())
+
+    def repl(match: re.Match[str]) -> str:
+        pre, quote, href, post = match.group(1), match.group(2), match.group(3), match.group(4)
+        dest = homepage_affiliate(href, partners)
+        if not dest and href not in approved:
+            return match.group(0)
+        if href in approved:
+            dest = href
+        parts = _strip_attr(f"{pre}{post}", "href")
+        parts = _strip_attr(parts, "rel")
+        parts = _strip_attr(parts, "target")
+        parts = " ".join(parts.split())
+        prefix = f"{parts} " if parts else ""
+        return (
+            f"<a {prefix}href={quote}{dest}{quote} "
+            f'rel="sponsored noopener noreferrer" target="_blank">'
+        )
+
+    return ANCHOR_RE.sub(repl, html)
 
 
 def slugify(value: str) -> str:
@@ -127,11 +203,14 @@ def render_markdown(text: str) -> str:
     return MD.convert(text or "")
 
 
-def href_for(listing: dict[str, Any]) -> tuple[str, bool]:
+def href_for(listing: dict[str, Any], partners: dict[str, str] | None = None) -> tuple[str, bool]:
     affiliate = str(listing.get("affiliate_url") or "").strip()
     url = str(listing.get("url") or "").strip()
     if affiliate:
         return affiliate, True
+    auto = homepage_affiliate(url, partners or {})
+    if auto:
+        return auto, True
     return url, False
 
 
@@ -190,7 +269,7 @@ def layout(
         credit = f'      <p class="credit">{escape(site_name)}</p>\n'
     home = site_href(config, "/")
     css = asset(config, "/css/style.css")
-    return f"""<!DOCTYPE html>
+    html = f"""<!DOCTYPE html>
 <html lang="{escape(config["language"], quote=True)}">
 <head>
   <meta charset="utf-8">
@@ -217,9 +296,10 @@ def layout(
 </body>
 </html>
 """
+    return rewrite_affiliate_anchors(html, config.get("affiliate_urls") or {})
 
 
-def render_listings(listings: list[dict[str, Any]]) -> str:
+def render_listings(listings: list[dict[str, Any]], partners: dict[str, str] | None = None) -> str:
     if not listings:
         return ""
     items: list[str] = []
@@ -229,7 +309,7 @@ def render_listings(listings: list[dict[str, Any]]) -> str:
             continue
         summary = str(listing.get("summary") or listing.get("description") or "").strip()
         category = str(listing.get("category") or "").strip()
-        href, is_affiliate = href_for(listing)
+        href, is_affiliate = href_for(listing, partners)
         heading: str
         if href:
             rel = "sponsored noopener noreferrer" if is_affiliate else "noopener noreferrer"
@@ -271,7 +351,7 @@ def render_page(config: dict[str, Any], page: dict[str, Any]) -> str:
     updated = page["last_updated"]
     body_html = render_markdown(page["body"])
     prose = f'      <div class="prose">\n{body_html}\n      </div>\n' if body_html else ""
-    listings = render_listings(page.get("listings") or [])
+    listings = render_listings(page.get("listings") or [], config.get("affiliate_urls") or {})
     inner = (
         "      <article>\n"
         f"        <h1>{escape(page['title'])}</h1>\n"

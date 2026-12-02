@@ -2,7 +2,7 @@
 title: Notaries open evenings, weekends & Sundays in Rochester, MN
 slug: rochester-mn-after-hours-notary
 description: 'Rochester, MN notaries open after 5 PM, on Saturdays and on Sundays: a shipping and notary shop that posts Sunday hours, The UPS Store notary hours until 7 PM, mobile notaries, and online notarization options.'
-last_updated: '2026-11-25'
+last_updated: '2026-12-02'
 draft: false
 listings:
 - name: Med City Ship
@@ -49,7 +49,7 @@ Minnesota law (Minn. Stat. § 358.645) lets Minnesota notaries registered with t
 - Proof (formerly Notarize): <https://www.proof.com/>
 - BlueNotary: <https://bluenotary.us/>
 - OneNotary: <https://onenotary.com/>
-- NotaryLive: <https://notarylive.com/>
+- NotaryLive: <https://notarylive.com#christiejustice>
 
 ## Find or check a Minnesota notary
 

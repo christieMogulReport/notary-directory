@@ -2,7 +2,7 @@
 title: Notaries open evenings, weekends & Sundays in Denver, CO
 slug: denver-co-after-hours-notary
 description: 'Denver, CO notaries open after 5 PM, on Saturdays and on Sundays: The UPS Store notary hours (10 Denver stores post Sunday notary hours), 24-hour and weekend mobile notaries, and Colorado remote online notarization options.'
-last_updated: 2026-11-20
+last_updated: '2026-12-02'
 draft: false
 listings:
 - name: The UPS Store W 38th Ave
@@ -95,7 +95,7 @@ Colorado allows remote notarization by audio-video call, done by Colorado notari
 - Proof (formerly Notarize): <https://www.proof.com/>
 - BlueNotary: <https://bluenotary.us/>
 - OneNotary: <https://onenotary.com/>
-- NotaryLive: <https://notarylive.com/>
+- NotaryLive: <https://notarylive.com#christiejustice>
 
 ## Check a notary's commission
 

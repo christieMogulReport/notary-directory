@@ -19,3 +19,9 @@ affiliate_disclosure: >
   Some links on this site are affiliate or referral links. If you buy or sign up
   through them, we may earn a commission at no extra cost to you. We only list
   resources we think are useful.
+
+# Homepage links to these hosts are rewritten at build time to the approved
+# affiliate URL, with rel="sponsored noopener noreferrer". Path-specific URLs
+# (for example notarylive.com/pricing) are left unchanged.
+affiliate_urls:
+  notarylive.com: "https://notarylive.com#christiejustice"

@@ -2,7 +2,7 @@
 title: Notaries open evenings, weekends & Sundays in Columbus, OH
 slug: columbus-oh-after-hours-notary
 description: 'Columbus, OH notaries open after 5 PM, on Saturdays and on Sundays: UPS Stores with posted Sunday notary hours (one until 6 PM), free appointments at the Main Library on weeknights and Sunday afternoons, 24/7 mobile notaries, and online notarization.'
-last_updated: '2026-11-27'
+last_updated: '2026-12-02'
 draft: false
 listings:
 - name: The UPS Store Olentangy Plaza (829 Bethel Rd)
@@ -77,7 +77,7 @@ Ohio law provides for online notaries public who notarize over audio-video commu
 - Proof (formerly Notarize): <https://www.proof.com/>
 - BlueNotary: <https://bluenotary.us/>
 - OneNotary: <https://onenotary.com/>
-- NotaryLive: <https://notarylive.com/>
+- NotaryLive: <https://notarylive.com#christiejustice>
 
 ## Good to know in Ohio
 

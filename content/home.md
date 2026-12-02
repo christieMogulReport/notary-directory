@@ -1,0 +1,1 @@
+Find a notary public open after 5pm, on Saturdays, or on Sundays near you, plus [online notarization](/online-notary-24-7-nights-sundays-holidays/) when nothing is open. One 24/7 option is [NotaryLive](https://notarylive.com#christiejustice).

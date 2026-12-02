@@ -2,7 +2,7 @@
 title: Notaries open evenings, weekends & Sundays in Albuquerque, NM
 slug: albuquerque-nm-after-hours-notary
 description: 'Albuquerque, NM notaries open after 5 PM, on Saturdays and on Sundays: The UPS Store notary hours (9 Albuquerque stores post Sunday notary hours), evening and weekend mobile notaries, and online notarization options.'
-last_updated: '2026-11-23'
+last_updated: '2026-12-02'
 draft: false
 listings:
 - name: The UPS Store Ellison Dr NW
@@ -86,7 +86,7 @@ New Mexico's Revised Uniform Law on Notarial Acts (RULONA, Sections 14-14A-1 to 
 - Proof (formerly Notarize): <https://www.proof.com/>
 - BlueNotary: <https://bluenotary.us/>
 - OneNotary: <https://onenotary.com/>
-- NotaryLive: <https://notarylive.com/>
+- NotaryLive: <https://notarylive.com#christiejustice>
 
 ## Find or check a New Mexico notary
 

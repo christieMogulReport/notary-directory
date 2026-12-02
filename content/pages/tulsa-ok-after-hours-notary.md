@@ -2,7 +2,7 @@
 title: Notaries open evenings, weekends & Sundays in Tulsa, OK
 slug: tulsa-ok-after-hours-notary
 description: 'Tulsa, OK notaries open after 5 PM, on Saturdays and on Sundays: UPS Store notary hours, a MidFirst Bank branch open Sundays, mobile notaries, and online notarization options.'
-last_updated: 2026-11-18
+last_updated: '2026-12-02'
 draft: false
 listings:
 - name: The UPS Store S Utica (near Utica Square)
@@ -95,7 +95,7 @@ Oklahoma has allowed remote online notarization since January 1, 2020 (Oklahoma 
 - Proof (formerly Notarize): <https://www.proof.com/>
 - BlueNotary: <https://bluenotary.us/>
 - OneNotary: <https://onenotary.com/>
-- NotaryLive: <https://notarylive.com/>
+- NotaryLive: <https://notarylive.com#christiejustice>
 
 ## Check a notary's commission
 

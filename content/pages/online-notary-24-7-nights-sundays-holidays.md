@@ -2,7 +2,7 @@
 title: 'Online notaries open 24/7: nights, Sundays & holidays'
 slug: online-notary-24-7-nights-sundays-holidays
 description: 'When every bank, UPS Store and library is closed, an online notary can notarize by video tonight, on a Sunday or on a holiday. Compare 24/7 online notary services (most start at $25), what you need, and when online notarization will not work.'
-last_updated: '2026-11-28'
+last_updated: '2026-12-02'
 draft: false
 listings:
 - name: Proof (formerly Notarize)
@@ -19,6 +19,7 @@ listings:
   category: 24/7 · From $25 · Mobile option
 - name: NotaryLive
   url: https://notarylive.com/
+  affiliate_url: https://notarylive.com#christiejustice
   summary: 'Pay-as-you-go online notarization at $25 per session, with 24/7 access to an online notary. The first 25 pages are included, there is no extra charge for additional seals or signatures, and it costs $5 per additional signer and $10 per on-demand witness. NotaryLive says you are charged only when a session is completed and that a session typically takes 10–15 minutes. On November 28, 2026 its pricing page showed a notice that notary availability may be limited over the holiday weekend. Source: https://notarylive.com/pricing'
   category: 24/7 · $25 · Extra seals included
 - name: NotaryCam (Notarize Now)

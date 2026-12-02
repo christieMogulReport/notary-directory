@@ -2,7 +2,7 @@
 title: Notaries open evenings, weekends & Sundays in Astoria, NY (Queens)
 slug: astoria-ny-after-hours-notary
 description: 'Astoria and Long Island City, Queens notaries open after 5 PM, on Saturdays and on Sundays: UPS Stores with posted notary hours until 7–7:30 PM on weeknights and on Sundays, a shipping store open Sundays, TD Bank branches, mobile notaries, and online notarization.'
-last_updated: '2026-11-30'
+last_updated: '2026-12-02'
 draft: false
 listings:
 - name: The UPS Store Astoria, Queens (28-24 Steinway St)
@@ -71,7 +71,7 @@ Since February 1, 2023, New York notaries can register with the Department of St
 - Proof (formerly Notarize): <https://www.proof.com/>
 - BlueNotary: <https://bluenotary.us/>
 - OneNotary: <https://onenotary.com/>
-- NotaryLive: <https://notarylive.com/>
+- NotaryLive: <https://notarylive.com#christiejustice>
 
 ## Check a notary's commission
 

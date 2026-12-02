@@ -2,7 +2,7 @@
 title: Notaries open evenings, weekends & Sundays in Washington, DC
 slug: washington-dc-after-hours-notary
 description: 'Washington, DC notaries open after 5 PM, on Saturdays and on Sundays: The UPS Store notary hours (5 DC stores post Sunday notary hours), evening and weekend mobile notaries, and online notarization options.'
-last_updated: 2026-11-22
+last_updated: '2026-12-02'
 draft: false
 listings:
 - name: The UPS Store Navy Yard
@@ -118,7 +118,7 @@ DC law allows a notary public located in the District to notarize for a remotely
 - Proof (formerly Notarize): <https://www.proof.com/>
 - BlueNotary: <https://bluenotary.us/>
 - OneNotary: <https://onenotary.com/>
-- NotaryLive: <https://notarylive.com/>
+- NotaryLive: <https://notarylive.com#christiejustice>
 
 ## Find or check a DC notary
 

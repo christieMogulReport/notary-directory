@@ -2,7 +2,7 @@
 title: Notaries open evenings, weekends & Sundays in Phoenix, AZ
 slug: phoenix-az-after-hours-notary
 description: 'Phoenix, AZ notaries open after 5 PM, on Saturdays and on Sundays: UPS Stores with posted notary hours until 8 PM on weeknights and until 5 PM on Sundays, 24/7 mobile notaries across Maricopa County, and online notarization, with Arizona''s $10 fee cap explained.'
-last_updated: '2026-11-29'
+last_updated: '2026-12-02'
 draft: false
 listings:
 - name: The UPS Store West Peoria Ave (3039 West Peoria Ave)
@@ -75,7 +75,7 @@ Arizona notaries can be commissioned as remote online notaries, who notarize ove
 - Proof (formerly Notarize): <https://www.proof.com/>
 - BlueNotary: <https://bluenotary.us/>
 - OneNotary: <https://onenotary.com/>
-- NotaryLive: <https://notarylive.com/>
+- NotaryLive: <https://notarylive.com#christiejustice>
 
 ## Good to know in Arizona
 
