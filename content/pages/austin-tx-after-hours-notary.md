@@ -2,7 +2,7 @@
 title: Notaries open evenings, weekends & Sundays in Austin, TX
 slug: austin-tx-after-hours-notary
 description: 'Austin, TX notaries open after 5 PM, on Saturdays and on Sundays: UPS Stores with posted Sunday notary hours, an appointment-only evening notary office open until 11 PM, the Central Library, mobile notaries, and online notarization.'
-last_updated: '2026-12-02'
+last_updated: '2026-12-14'
 draft: false
 listings:
 - name: The UPS Store Wells Branch Plaza (1779 Wells Branch Pkwy)
@@ -64,7 +64,7 @@ FedEx Office's Austin location pages point notary customers to FedEx Office Onli
 
 ## When nothing is open: online notarization
 
-Texas commissions online notaries: the Texas Secretary of State describes an Online Notary Public as a notary it commissions who has the same authority as a traditional notary and can perform notarizations over secure two-way audio-video (<https://www.sos.texas.gov/statdoc/notary-public.shtml>). If you book a video session with a local notary, ask whether they hold a Texas online notary commission. The national services below work by video call on your own device and generally use notaries commissioned in other states. Many documents are accepted that way, but some offices, courts, and foreign embassies may not accept an online notarization. Check with whoever will receive your document first.
+Texas commissions online notaries: the Texas Secretary of State describes an Online Notary Public as a notary it commissions who has the same authority as a traditional notary and can perform notarizations over secure two-way audio-video. You can look up a Texas notary, including its online notary information, through the Secretary of State's SOS Direct portal (<https://texas-sos.appianportalsgov.com/sos-direct>). If you book a video session with a local notary, ask whether they hold a Texas online notary commission. The national services below work by video call on your own device and generally use notaries commissioned in other states. Many documents are accepted that way, but some offices, courts, and foreign embassies may not accept an online notarization. Check with whoever will receive your document first.
 
 - Proof (formerly Notarize): <https://www.proof.com/>
 - BlueNotary: <https://bluenotary.us/>
@@ -73,7 +73,7 @@ Texas commissions online notaries: the Texas Secretary of State describes an Onl
 
 ## Find or check a Texas notary
 
-The Texas Secretary of State's free Notary Search lets you look up a notary's commission by name, notary ID, ZIP code or county (<https://direct.sos.state.tx.us/notaries/notarysearch.asp>), and the state publishes its list of commissioned notaries on the Texas Open Data Portal (<https://data.texas.gov/dataset/Texas-Notary-Public-Commissions/gmd3-bnrd>). If you have an account at a bank or credit union, ask whether a notary is on staff; branch notaries usually work weekday hours only, and some branches open on Saturday mornings.
+You can look up a Texas notary and check a notary's commission through the Texas Secretary of State's SOS Direct portal (<https://texas-sos.appianportalsgov.com/sos-direct>), and the state publishes its list of commissioned notaries on the Texas Open Data Portal (<https://data.texas.gov/dataset/Texas-Notary-Public-Commissions/gmd3-bnrd>). If you have an account at a bank or credit union, ask whether a notary is on staff; branch notaries usually work weekday hours only, and some branches open on Saturday mornings.
 
 Also see: [Notaries open evenings, weekends & Sundays in Oklahoma City, OK](../oklahoma-city-ok-after-hours-notary/) · [Notaries open evenings, weekends & Sundays in Tulsa, OK](../tulsa-ok-after-hours-notary/) · [Notaries open evenings, weekends & Sundays in Albuquerque, NM](../albuquerque-nm-after-hours-notary/) · [Notaries open evenings, weekends & Sundays in Denver, CO](../denver-co-after-hours-notary/) · [Notaries open evenings, weekends & Sundays in Raleigh, NC](../raleigh-nc-after-hours-notary/) · [Notaries open evenings, weekends & Sundays in Washington, DC](../washington-dc-after-hours-notary/) · [Notaries open evenings, weekends & Sundays in Rochester, MN](../rochester-mn-after-hours-notary/)
 
@@ -84,7 +84,7 @@ Also see: [Notaries open evenings, weekends & Sundays in Oklahoma City, OK](../o
 - Austin Public Library, Passport & Notary Services: <https://library.austintexas.gov/passports>
 - 1MobileNotary, Austin, TX: <https://1mobilenotary.com/states/texas/austin>
 - FedEx Office Austin, TX locations: <https://local.fedex.com/en-us/tx/austin>
-- Texas Secretary of State, Notary Public (traditional and online notaries): <https://www.sos.texas.gov/statdoc/notary-public.shtml>; Notary Search: <https://direct.sos.state.tx.us/notaries/notarysearch.asp>
+- Texas Secretary of State, SOS Direct (notary information and notary lookup): <https://texas-sos.appianportalsgov.com/sos-direct>
 - Texas Notary Public Commissions (Texas Open Data Portal): <https://data.texas.gov/dataset/Texas-Notary-Public-Commissions/gmd3-bnrd>
 
 Hours and services change. If you spot an error, call the business directly to confirm before you go.
