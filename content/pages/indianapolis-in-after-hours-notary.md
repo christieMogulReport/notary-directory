@@ -112,4 +112,4 @@ See all 15 Indianapolis locations at <https://locations.theupsstore.com/in/india
 
 Hours and services change. If you spot an error, call the business directly to confirm before you go.
 
-Also see: [Notaries open evenings, weekends & Sundays in Chicago, IL](../chicago-il-after-hours-notary/) · [Notaries open evenings, weekends & Sundays in Columbus, OH](../columbus-oh-after-hours-notary/) · [Notaries open evenings, weekends & Sundays in Nashville, TN](../nashville-tn-after-hours-notary/) · [Online notaries open 24/7: nights, Sundays & holidays](../online-notary-24-7-nights-sundays-holidays/)
+Also see: [Notaries open evenings, weekends & Sundays in Chicago, IL](../chicago-il-after-hours-notary/) · [Notaries open evenings, weekends & Sundays in Columbus, OH](../columbus-oh-after-hours-notary/) · [Notaries open evenings, weekends & Sundays in Nashville, TN](../nashville-tn-after-hours-notary/) · [Notaries open evenings, weekends & Sundays in Louisville, KY](../louisville-ky-after-hours-notary/) · [Online notaries open 24/7: nights, Sundays & holidays](../online-notary-24-7-nights-sundays-holidays/)
